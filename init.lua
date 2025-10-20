@@ -1,0 +1,7 @@
+-- This file is now empty as the plugin is structured in lua/peacock.lua and plugin/peacock.lua
+-- You can add a setup call here if you want to configure the plugin:
+-- require('peacock').setup({
+--     lualine = { enabled = true },
+--     use_user_colorscheme = false,
+--     zen_mode = false,
+-- })
