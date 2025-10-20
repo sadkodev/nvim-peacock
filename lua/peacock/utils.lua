@@ -14,7 +14,7 @@ function M.instance_nvim()
     if not h then return 0 end
     local out = h:read("*a")
     h:close()
-    return tonumber(out) or 0
+    return tonumber(out) / 2 or 0
 end
 
 return M

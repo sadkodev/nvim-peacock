@@ -40,7 +40,7 @@ function M.apply_random_theme()
     math.randomseed(utils.seed_from_cwd())
     local generated_colors
 
-    if utils.instance_nvim() <= 1 then
+    if utils.instance_nvim() < 2 then
         -- If only one instance, revert to default Lualine theme
         if pcall(require, "lualine") then
             require("lualine").setup({}) -- Reset to default
