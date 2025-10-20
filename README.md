@@ -10,9 +10,6 @@ The plugin's architecture is designed to be modular and extensible, allowing for
 
 ## 📸 Demonstration
 
-<!-- Add your demonstration image here -->
-<!-- Example: ![nvim-peacock demo](path/to/your/image.png) -->
-
 ## 🚀 Installation
 
 It is recommended to use a plugin manager like `lazy.nvim`.
@@ -20,7 +17,7 @@ It is recommended to use a plugin manager like `lazy.nvim`.
 ```lua
 -- init.lua or in your lazy.nvim configuration
 {
-  'sadko/nvim-peacock', -- Ensure this path is correct if you have it locally or if you publish it on GitHub
+  'sadkodev/nvim-peacock', 
   config = function()
     require('peacock').setup({
       -- Configuration options (see below)
