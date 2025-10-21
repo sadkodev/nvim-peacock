@@ -22,6 +22,7 @@ It is recommended to use a plugin manager like `lazy.nvim`.
     require('peacock').setup({
       -- Configuration options (see below)
       lualine = { enabled = true },
+      use_user_colorscheme = true,
     })
   end
 }
