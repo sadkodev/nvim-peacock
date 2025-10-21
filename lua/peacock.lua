@@ -5,8 +5,7 @@ M.config = {
     lualine = {
         enabled = true,
     },
-    use_user_colorscheme = false, -- Use the current Neovim colorscheme as a base
-    -- Add more configurable components here (e.g., statusline, tabline, etc.)
+    use_user_colorscheme = true,
 }
 
 local colors = require("peacock.colors")
